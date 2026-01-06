@@ -1,0 +1,39 @@
+# .gitignore for WireGuard VPN Docker Project
+
+# Configuration directory contains sensitive keys and peer configs
+config/
+
+# Docker volumes
+volumes/
+
+# Environment files
+.env
+.env.local
+
+# Backup files
+*.backup
+*.bak
+*~
+*.tar.gz
+*.zip
+
+# Log files
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
+*.tmp
